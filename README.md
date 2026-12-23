@@ -1,4 +1,4 @@
-<img src="assets/akash-hero.svg" width="100%" alt="Akash Reddy Gaddam, Cybersecurity Analyst">
+<img src="akash-hero.svg" width="100%" alt="Akash Reddy Gaddam, Cybersecurity Analyst">
 
 ## About me
 I'm a cybersecurity analyst focused on defensive security: monitoring SIEM alerts, investigating incidents and building detections. I hold a Master's in Cybersecurity from the University of Houston (2026) and am open to relocating within the USA.
@@ -41,4 +41,4 @@ I'm a cybersecurity analyst focused on defensive security: monitoring SIEM alert
 ## Connect
 [LinkedIn](https://linkedin.com/in/akash-reddy-gaddam) · [Email](mailto:akashreddy1703@gmail.com)
 
-<img src="assets/footer.svg" width="100%" alt="Detect, investigate, respond">
+<img src="footer.svg" width="100%" alt="Detect, investigate, respond">
