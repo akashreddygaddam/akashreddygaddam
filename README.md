@@ -24,6 +24,10 @@
 <img src="https://ghchart.rshah.org/701A3D/akashreddygaddam" width="100%" alt="GitHub contribution chart">
 
 ## Connect
-[LinkedIn](https://linkedin.com/in/akash-reddy-gaddam) · [Email](mailto:akashreddy1703@gmail.com)
+<p align="center">
+  <a href="https://linkedin.com/in/akash-reddy-gaddam"><img src="https://img.shields.io/badge/LINKEDIN-Connect_with_me-701A3D?style=for-the-badge&labelColor=190B12" height="42" alt="LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="mailto:akashreddy1703@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Get_in_touch-C77B9B?style=for-the-badge&logo=gmail&logoColor=white&labelColor=451126" height="42" alt="Email"></a>
+</p>
 
 <img src="footer.svg" width="100%" alt="Detect, investigate, respond">
