@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 193" font-family="Segoe UI,Arial,sans-serif">
+<style>.f{animation:f .8s ease-out both}@keyframes f{from{opacity:0;transform:translateX(-30px)}}
+.p{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.25}}
+.r{stroke-dasharray:120 880;animation:r 6s linear infinite}@keyframes r{to{stroke-dashoffset:-1000}}
+@media (prefers-reduced-motion:reduce){.f,.p,.r{animation:none}}</style>
+<rect width="800" height="193" rx="14" fill="#190B12"/>
+<rect x="2" y="2" width="796" height="189" rx="13" fill="none" stroke="#451126" stroke-width="2"/>
+<rect class="r" x="2" y="2" width="796" height="189" rx="13" fill="none" stroke="#C77B9B" stroke-width="2" pathLength="1000"/>
+<text x="30" y="45" font-size="25" font-weight="700" fill="#C77B9B">Splunk BOTS v3 Investigation</text><g class="f" style="animation-delay:0.2s"><circle class="p" cx="36" cy="84" r="5" fill="#C77B9B" style="animation-delay:0.0s"/><text x="56" y="90" font-size="17" fill="#F8F0F3">Investigating a simulated AWS cloud attack and mapping findings to MITRE</text><text x="56" y="115" font-size="17" fill="#F8F0F3">ATT&amp;CK.</text></g><g class="f" style="animation-delay:0.45s"><circle class="p" cx="36" cy="148" r="5" fill="#C77B9B" style="animation-delay:0.3s"/><text x="56" y="154" font-size="17" fill="#F8F0F3">Splunk, AWS</text></g></svg>
